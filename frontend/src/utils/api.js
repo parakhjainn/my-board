@@ -1,7 +1,7 @@
 // utils/api.js
 import axios from "axios";
 
-const API_BASE_URL = "http://localhost:5222/api/canvas"; 
+const API_BASE_URL = "https://my-board-uhfy.onrender.com/api/canvas"; 
 
 const token = localStorage.getItem('myboard_user_token')
 const canvasId = localStorage.getItem('canvas_id')
